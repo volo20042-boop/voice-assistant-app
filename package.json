@@ -1,0 +1,22 @@
+{
+  "name": "voiceassistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@expo/metro-runtime": "^55.0.10",
+    "expo": "^55.0.17",
+    "expo-speech": "~55.0.13",
+    "react-dom": "^19.2.5",
+    "react-native": "^0.85.2",
+    "react-native-voice": "^0.3.0",
+    "react-native-web": "^0.21.2"
+  }
+}
